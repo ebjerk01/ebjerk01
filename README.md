@@ -10,6 +10,9 @@ I also run a homelab and write the software to manage it.
   Early alpha, with signed releases.
 - **[Labradoor](https://github.com/ebjerk01/labradoor)**: one self-hosted control room for a homelab.
   It covers Proxmox, backups, DNS, the reverse proxy, the media stack and identity, as modules.
+- **[drivesalvage](https://github.com/ebjerk01/drivesalvage)**: clean-room disc and drive recovery for Linux, in Rust with a GTK 4 app and a CLI.
+  It backs up CDs, DVDs and Blu-ray, rescues failing hard disks, SSDs and USB sticks, and captures DV tapes over FireWire.
+  It only reads unless you choose otherwise. First release candidate (1.0.0-rc1).
 
 #### Reverse-engineering notes
 
